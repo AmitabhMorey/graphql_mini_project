@@ -14,7 +14,7 @@ async function runTest(name: string, query: string, variables = {}) {
     body: JSON.stringify({ query, variables })
   });
 
-  const result = await response.json();
+  const result = (await response.json()) as any;
   if (result.errors) {
     console.error(`❌ FAILED: ${name}`);
     console.error(JSON.stringify(result.errors, null, 2));

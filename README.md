@@ -28,12 +28,12 @@ Instead of polling, Subscriptions push live events (\`appointmentCreated\`, \`ap
    \`\`\`bash
    npm install
    \`\`\`
-2. Confgure Database Context (\`.env\` file automatically created for you):
-   \`\`\`env
+2. Configure Database Context (create a `.env` file):
+   ```env
    NEO4J_URI=neo4j://localhost:7687
    NEO4J_USER=neo4j
-   NEO4J_PASSWORD=password
-   \`\`\`
+   NEO4J_PASSWORD=your_password_here
+   ```
 3. Seed the initial state and JWT tokens
    \`\`\`bash
    npx tsx src/scripts/seed.ts
